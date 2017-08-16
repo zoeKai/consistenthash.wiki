@@ -13,7 +13,7 @@
     MyShard shard = shardPolicy.getShardInfo(SafeEncoder.encode("wwwjdcom"));
     System.out.println("look "+ shard.getName() +" "+ hashing.hash("wwwjdcom"));
 
-[MyShard.java](https://github.com/zoeKai/consistenthash/wiki/Quick-Start#MyShard)
+### MyShard.java
 
     class MyShard implements ShardInfo {
     
